@@ -31,3 +31,4 @@ _To be completed from the ChatGPT log._
 - `evidence/development_ledger.md`: the full chronological record of every version, labelled verified, reported, offline test, live test or proposal.
 - `evidence/changelogs/`: release notes for each build.
 - `evidence/test-summary-0.10.61.txt`: per-file test results.
+- `evidence/version_register.csv`: one row per version (builder, build time, whether the zip survives, record source).
