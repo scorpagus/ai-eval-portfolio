@@ -1,0 +1,26 @@
+# Adventora development ledger
+
+GitHub cannot display the full ledger (2.5 MB) in one page, so it is split into the files below, in order.
+
+- [How to read this ledger](01.md) (6 KB)
+- [Part 1. Timeline at a glance](02.md) (4 KB)
+- [Part 2. Owner instructions and standing rules, in the order they were set](03.md) (11 KB)
+- [Part 3. Version index](04.md) (18 KB)
+- [Part 4. Per-version ledger (every recorded change, verbatim) (0.1.0 to 0.9.37)](05.md) (335 KB)
+- [Part 4. Per-version ledger (every recorded change, verbatim) (0.9.38 to 0.10.19)](06.md) (334 KB)
+- [Part 4. Per-version ledger (every recorded change, verbatim) (0.10.20 to 0.10.52)](07.md) (343 KB)
+- [Part 4. Per-version ledger (every recorded change, verbatim) (0.10.53 to 0.10.61)](08.md) (126 KB)
+- [Part 5. Conversation ledger: all 26 threads and the project chat](09.md) (176 KB)
+- [Part 6. Licensing and data-source investigations](10.md) (9 KB)
+- [Part 7. Proposals: rejected, deferred, not built, or built differently](11.md) (5 KB)
+- [Part 8. Regressions, root causes and corrections](12.md) (6 KB)
+- [Part 9. Live-client reports and live tests](13.md) (5 KB)
+- [Part 10. Test history](14.md) (15 KB)
+- [Part 11. Methodology: how Ria directed the AIs (OPEN)](15.md) (3 KB)
+- [Part 12. Open items at v0.10.61-test](16.md) (1 KB)
+- [Appendix A. Codex's reconstructions of the pre-Claude history (verbatim, written by Codex)](17.md) (21 KB)
+- [Appendix B. Loose test artefacts](18.md) (16 KB)
+- [Appendix C. Archive evidence: every surviving build, diffed against the previous one [verified] (0.1.0 to 0.9.22)](19.md) (370 KB)
+- [Appendix C. Archive evidence: every surviving build, diffed against the previous one [verified] (0.9.23 to 0.9.53)](20.md) (339 KB)
+- [Appendix C. Archive evidence: every surviving build, diffed against the previous one [verified] (0.9.56 to 0.10.24)](21.md) (335 KB)
+- [Appendix C. Archive evidence: every surviving build, diffed against the previous one [verified] (0.10.25 to 0.10.61)](22.md) (102 KB)
