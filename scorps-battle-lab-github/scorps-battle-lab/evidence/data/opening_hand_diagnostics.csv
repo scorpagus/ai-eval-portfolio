@@ -1,0 +1,99 @@
+﻿profile,deck_name,commander,card_count,status,samples,seed,front_face_lands_in_deck,hands_with_0_lands,hands_with_1_lands,hands_with_2_lands,hands_with_3_lands,hands_with_4_lands,hands_with_5_lands,hands_with_6_lands,hands_with_7_lands
+P001,[6.5] Jodah – War of the Gods | 2–4P,"Jodah, the Unifier",100,draft_strategy_pending_scenario_validation,1000,2026121300,36,30,174,267,302,171,40,15,1
+P002,baby,Child of Alara,90,hold_incomplete,0,,37,,,,,,,,
+P003,[7.0] The Master - Legendary Clone Tempo | 2P,"The Master, Multiplied",100,draft_strategy_pending_scenario_validation,1000,2026121302,35,57,183,295,280,140,38,6,1
+P004,[7.5] The Master - Myriad & Permanent Clones | 3-4P,"The Master, Multiplied",100,draft_strategy_pending_scenario_validation,1000,2026121303,36,43,152,301,298,152,50,4,0
+P005,[6.0] Georgiou - Life Spending & Immortality | 2-4P,"Georgiou, Terran Emperor",100,draft_strategy_pending_scenario_validation,1000,2026121304,36,46,171,279,278,163,50,12,1
+P006,"[6.5] Doran, Siege Tower - Treefolk Toughness | 2-3P","Doran, the Siege Tower",100,draft_strategy_pending_scenario_validation,1000,2026121305,34,38,187,307,279,137,41,11,0
+P007,[7.0] Arcades - Defenders & Toughness Combat | 2-4P,"Arcades, the Strategist",100,draft_strategy_pending_scenario_validation,1000,2026121306,35,43,185,289,284,154,36,9,0
+P008,"[7.5] Doran, Besieged by Time - Super Toughness | 2-3P","Doran, Besieged by Time",100,draft_strategy_pending_scenario_validation,1000,2026121307,34,48,179,326,291,107,41,8,0
+P009,[7.5] Ramos - Counters & Explosive Mana | 2-4P,"Ramos, Dragon Engine",100,draft_strategy_pending_scenario_validation,1000,2026121308,38,39,147,274,287,181,62,8,2
+P010,[8.0] Atraxa - Poison & Proliferate | 2-3P,"Atraxa, Praetors' Voice",100,draft_strategy_pending_scenario_validation,1000,2026121309,34,49,190,311,258,140,42,9,1
+P011,[8.0] The Reaper - Minus Counters & Death | 3-4P,"The Reaper, King No More",100,draft_strategy_pending_scenario_validation,1000,2026121310,35,47,184,317,270,133,42,7,0
+P012,[8.0] Tidus - Counter Transfer & Proliferate | 2-4P,"Tidus, Yuna's Guardian",100,draft_strategy_pending_scenario_validation,1000,2026121311,34,51,183,298,271,138,51,8,0
+P013,[7.0] Arabella - Small Creatures & Attack Drain | 3-4P,"Arabella, Abandoned Doll",100,draft_strategy_pending_scenario_validation,1000,2026121312,36,40,173,284,284,153,58,7,1
+P014,[7.0] Norin - Repeatable ETB & Burn | 3-4P,Norin the Wary,100,draft_strategy_pending_scenario_validation,1000,2026121313,34,45,216,300,262,132,43,2,0
+P015,[7.0] Yurlok - Mana Burn & Resource Punishment | 3-4P,Yurlok of Scorch Thrash,100,draft_strategy_pending_scenario_validation,1000,2026121314,33,50,208,331,260,112,37,2,0
+P016,[7.5] Gollum - Lifegain & Lethal Drain | 2P,"Gollum, Obsessed Stalker",100,draft_strategy_pending_scenario_validation,1000,2026121315,34,47,183,323,261,147,37,2,0
+P017,[8.0] Kambal - Token Copying & Life Drain | 3-4P,"Kambal, Profiteering Mayor",100,draft_strategy_pending_scenario_validation,1000,2026121316,36,43,156,283,286,166,50,15,1
+P018,[8.5] Oloro - Lifegain & Drain Combo | 2-4P,"Oloro, Ageless Ascetic",100,draft_strategy_pending_scenario_validation,1000,2026121317,31,62,216,312,243,127,37,3,0
+P019,[9.0] Nekusar - Turbo Wheels & Draw Punishment | 3-4P,"Nekusar, the Mindrazer",100,draft_strategy_pending_scenario_validation,1000,2026121318,32,63,226,322,265,93,28,2,1
+P020,[7.0] Kresh - Sacrifice & Power Scaling | 2-3P,Kresh the Bloodbraided,100,draft_strategy_pending_scenario_validation,1000,2026121319,37,34,164,281,305,156,51,9,0
+P021,[7.0] Slimefoot - Saprolings & Death Drain | 3-4P,"Slimefoot, the Stowaway",100,draft_strategy_pending_scenario_validation,1000,2026121320,34,45,190,337,274,119,33,2,0
+P022,[7.5] Mikaeus - Zombie Tribal & Undying | 3-4P,"Mikaeus, the Unhallowed",100,draft_strategy_pending_scenario_validation,1000,2026121321,37,43,162,260,313,155,51,15,1
+P023,[8.0] Alesha - Attack Recursion & Graveyard Toolbox | 2P,"Alesha, Who Laughs at Fate",100,draft_strategy_pending_scenario_validation,1000,2026121322,35,62,186,291,262,147,45,7,0
+P024,[8.0] Atla Palani - Eggs & Creature Cheating | 3-4P,"Atla Palani, Nest Tender",100,draft_strategy_pending_scenario_validation,1000,2026121323,35,44,200,321,251,139,38,5,2
+P025,[8.0] Meren - Recursion & Sacrifice Toolbox | 2-4P,Meren of Clan Nel Toth,100,draft_strategy_pending_scenario_validation,1000,2026121324,34,52,193,292,287,126,42,7,1
+P026,[8.0] Scion - Self-Mill & Mass Reanimation | 2-4P,Scion of the Ur-Dragon,100,draft_strategy_pending_scenario_validation,1000,2026121325,34,56,180,298,284,147,32,2,1
+P027,[8.0] The Great Goblin - Goblin Sacrifice Combo | 2-4P,The Great Goblin,100,draft_strategy_pending_scenario_validation,1000,2026121326,35,40,167,286,293,161,41,12,0
+P028,[8.5] Slimefoot & Squee - Recursion Toolbox | 2P,Slimefoot and Squee,100,draft_strategy_pending_scenario_validation,1000,2026121327,36,37,155,303,276,171,47,11,0
+P029,[5.0] Sarek - Creature Diversity & Counters | 2-4P,"Sarek, Federation Ambassador",100,draft_strategy_pending_scenario_validation,1000,2026121328,37,41,130,281,319,158,58,12,1
+P030,[6.5] Morophon - Changelings & Tribal Synergy | 3-4P,"Morophon, the Boundless",100,draft_strategy_pending_scenario_validation,1000,2026121329,37,45,162,280,259,193,56,5,0
+P031,"[6.5] Rin & Seri - Cats, Dogs & Token Damage | 3-4P","Rin and Seri, Inseparable",100,draft_strategy_pending_scenario_validation,1000,2026121330,37,44,152,301,296,150,49,8,0
+P032,[6.5] Strefan - Vampires & Blood Token Cheating | 3-4P,"Strefan, Maurer Progenitor",100,draft_strategy_pending_scenario_validation,1000,2026121331,37,33,149,312,286,156,52,11,1
+P033,[7.5] Darien - Self-Damage & Soldier Tokens | 3-4P,"Darien, King of Kjeldor",100,draft_strategy_pending_scenario_validation,1000,2026121332,36,44,173,303,252,175,42,9,2
+P034,[7.5] Gishath - Dinosaurs & Combat Cheating | 3-4P,"Gishath, Sun's Avatar",100,draft_strategy_pending_scenario_validation,1000,2026121333,32,50,217,311,276,115,27,4,0
+P035,[7.5] Shroofus - Saprolings & Combat Swarm | 2-3P,Shroofus Sproutsire,100,draft_strategy_pending_scenario_validation,1000,2026121334,35,41,204,288,272,141,50,3,1
+P036,[7.5] Trostani - Populate & Token Lifegain | 3-4P,"Trostani, Selesnya's Voice",100,draft_strategy_pending_scenario_validation,1000,2026121335,35,43,173,337,256,144,37,9,1
+P037,[8.0] Lathril - Elf Swarm & Mana Combo | 2-4P,"Lathril, Blade of the Elves",100,draft_strategy_pending_scenario_validation,1000,2026121336,33,40,194,341,258,124,41,2,0
+P038,[8.0] Pantlaza - Dinosaur Discover & Blink | 3-4P,"Pantlaza, Sun-Favored",100,draft_strategy_pending_scenario_validation,1000,2026121337,35,37,167,329,257,151,48,10,1
+P039,[8.5] The Ur-Dragon - Dragon Tribal & Cheating | 2-4P,The Ur-Dragon,100,draft_strategy_pending_scenario_validation,1000,2026121338,33,56,202,296,283,121,39,3,0
+P040,[7.5] Cruelclaw - Free Spells & Extra Combats | 2-3P,The Infamous Cruelclaw,100,draft_strategy_pending_scenario_validation,1000,2026121339,37,35,145,298,290,168,56,8,0
+P041,[7.5] Zaxara - Hydra Tribal & X Spells | 2-4P,"Zaxara, the Exemplary",100,draft_strategy_pending_scenario_validation,1000,2026121340,36,35,176,282,285,156,56,9,1
+P042,[8.0] Rakdos - Damage & Eldrazi Cost Reduction | 3-4P,"Rakdos, Lord of Riots",100,draft_strategy_pending_scenario_validation,1000,2026121341,37,42,154,301,264,173,54,10,2
+P043,[8.0] Zhulodok - Big Artifacts & Double Cascade | 3-4P,"Zhulodok, Void Gorger",100,draft_strategy_pending_scenario_validation,1000,2026121342,33,56,223,312,254,117,31,7,0
+P044,[8.5] Marwyn - Elf Mana & Untap Combo | 2-4P,"Marwyn, the Nurturer",100,draft_strategy_pending_scenario_validation,1000,2026121343,30,61,238,339,239,101,20,2,0
+P045,[8.5] Phelia - Repeatable Blink & Tempo Control | 2P,"Phelia, Exuberant Shepherd",100,draft_strategy_pending_scenario_validation,1000,2026121344,36,39,171,302,298,148,35,7,0
+P046,[8.5] Yuriko - Ninja Swarm & Topdeck Damage | 3-4P,"Yuriko, the Tiger's Shadow",100,draft_strategy_pending_scenario_validation,1000,2026121345,30,70,218,327,258,103,24,0,0
+P047,[9.5] Yuriko - Ninja Tempo & Oracle Combo | 2P,"Yuriko, the Tiger's Shadow",100,draft_strategy_pending_scenario_validation,1000,2026121346,23,151,359,302,149,33,6,0,0
+P048,[8.0] Inalla - Wizard Copies & Recursion Combo | 3-4P,"Inalla, Archmage Ritualist",100,draft_strategy_pending_scenario_validation,1000,2026121347,37,30,162,269,301,178,46,12,2
+P049,[9.0] Ashling - Elemental Evoke & Food Chain | 2-4P,"Ashling, the Limitless",100,draft_strategy_pending_scenario_validation,1000,2026121348,32,63,227,299,258,114,37,2,0
+P050,[9.0] Mikaeus - Turbo Undying & Sacrifice Combo | 2-4P,"Mikaeus, the Unhallowed",100,draft_strategy_pending_scenario_validation,1000,2026121349,34,47,207,293,255,156,32,10,0
+P051,[9.0] Zaxara - Infinite Mana & X Spell Combo | 2-4P,"Zaxara, the Exemplary",100,draft_strategy_pending_scenario_validation,1000,2026121350,32,67,213,307,269,109,34,1,0
+P052,[9.5] Magda - Dwarven Treasure & Artifact Combo | 2-4P,"Magda, Brazen Outlaw",100,draft_strategy_pending_scenario_validation,1000,2026121351,30,84,226,335,235,96,21,3,0
+P053,[7.0] Minstrel - Land Animation & Landfall | 3-4P,The Wandering Minstrel,100,draft_strategy_pending_scenario_validation,1000,2026121352,48,11,56,176,290,267,150,45,5
+P054,[7.5] Azusa - Extra Lands & Landfall | 2-4P,"Azusa, Lost but Seeking",100,draft_strategy_pending_scenario_validation,1000,2026121353,45,21,80,191,297,254,118,36,3
+P055,[8.0] Hearthhull - Land Sacrifice & Recursion | 3-4P,"Hearthhull, the Worldseed",100,draft_strategy_pending_scenario_validation,1000,2026121354,41,17,114,236,305,216,95,17,0
+P056,[7.0] Yarus - Manifest & Death Triggers | 2-4P,"Yarus, Roar of the Old Gods",100,draft_strategy_pending_scenario_validation,1000,2026121355,36,40,175,283,297,151,47,7,0
+P057,7.5] Kadena - Mass Manifest & Morph Swarm | 3-4P,"Kadena, Slinking Sorcerer",100,draft_strategy_pending_scenario_validation,1000,2026121356,35,50,170,309,284,144,38,3,2
+P058,[7.5] Kadena - Morph Control & Toolbox | 3-4P,"Kadena, Slinking Sorcerer",100,draft_strategy_pending_scenario_validation,1000,2026121357,36,50,176,264,295,149,58,8,0
+P059,[5.0] Dack Fayden - Gifts & Forced Combat | 4P,"Dack Fayden, Helping Hand",100,draft_strategy_pending_scenario_validation,1000,2026121358,38,25,132,266,320,176,71,9,1
+P060,[6.0] Zedruu - Political Donations & Pillowfort | 3-4P,Zedruu the Greathearted,100,draft_strategy_pending_scenario_validation,1000,2026121359,37,28,162,271,294,178,54,12,1
+P061,[7.5] Beamtown Bullies - Lethal Graveyard Gifts | 3-4P,The Beamtown Bullies,100,draft_strategy_pending_scenario_validation,1000,2026121360,36,32,156,299,298,146,55,14,0
+P062,[7.5] Eriette - Aura Theft & Enchantress | 2-3P,"Eriette, the Beguiler",100,draft_strategy_pending_scenario_validation,1000,2026121361,34,38,187,298,297,143,31,5,1
+P063,[7.5] Zedruu - Hostile Donations & Alt Wins | 2-4P,Zedruu the Greathearted,100,draft_strategy_pending_scenario_validation,1000,2026121362,35,37,183,317,261,149,46,7,0
+P064,[7.5] Jeleva - Stolen Spells & Extra Turns | 3-4P,"Jeleva, Nephalia's Scourge",100,draft_strategy_pending_scenario_validation,1000,2026121363,33,51,179,326,290,121,25,8,0
+P065,"[8.0] Maralen, Ria Ascendant - Faerie Theft | 3-4P","Maralen, Fae Ascendant",100,draft_strategy_pending_scenario_validation,1000,2026121364,33,65,195,327,268,104,34,7,0
+P066,[8.5] Kotis - Voltron & Library Theft | 2-3P,"Kotis, the Fangkeeper",100,draft_strategy_pending_scenario_validation,1000,2026121365,34,43,182,316,293,121,41,4,0
+P067,[4.5] Phage - Death Denial & Instant Kill | 2-3P,Phage the Untouchable,100,draft_strategy_pending_scenario_validation,1000,2026121366,37,36,154,275,284,189,49,12,1
+P068,[4.5] River Song - Bottomdeck & Search Punishment | 3-4P,River Song,100,draft_strategy_pending_scenario_validation,1000,2026121367,37,34,142,294,300,164,54,12,0
+P069,[6.0] Zenos - Rival Assassination & Alt Win | 3-4P,"Zenos yae Galvus // Shinryu, Transcendent Rival",100,draft_strategy_pending_scenario_validation,1000,2026121368,37,35,164,265,309,161,59,7,0
+P070,[7.0] Mirko Vosk - Combat Mill & Library Kill | 2P,"Mirko Vosk, Mind Drinker",100,draft_strategy_pending_scenario_validation,1000,2026121369,32,55,214,328,247,118,35,3,0
+P071,[7.0] Tom Bombadil - Saga Chains & Lore Counters | 3-6P,Tom Bombadil,100,draft_strategy_pending_scenario_validation,1000,2026121370,35,43,186,292,282,145,51,1,0
+P072,[7.5] Ninth Doctor & Clara - Upkeeps & Suspend | 3-4P,The Ninth Doctor & Clara Oswald,100,draft_strategy_pending_scenario_validation,1000,2026121371,35,54,170,308,266,156,42,3,1
+P073,[7.5] Obeka - End Turn & Ignore Drawbacks | 2-3P,"Obeka, Brute Chronologist",105,hold_incomplete,0,,37,,,,,,,,
+P074,[8.0] The Prismatic Bridge - Superfriends | 3-4P,"Esika, God of the Tree // The Prismatic Bridge",100,draft_strategy_pending_scenario_validation,1000,2026121373,36,44,158,307,275,162,42,12,0
+P075,[8.5] Fblthp - Self-Mill & Empty Library Combo | 2-4P,"Fblthp, Impossibly Lost",100,draft_strategy_pending_scenario_validation,1000,2026121374,34,45,193,297,289,141,31,4,0
+P076,[9.0] Kenrith - Infinite Mana & Alternate Wins | 2-4P,"Kenrith, the Returned King",100,draft_strategy_pending_scenario_validation,1000,2026121375,34,53,200,287,265,143,45,7,0
+P077,[7.5] Tergrid - Discard & Sacrifice Theft | 2-4P,"Tergrid, God of Fright // Tergrid's Lantern",100,draft_strategy_pending_scenario_validation,1000,2026121376,37,24,164,291,272,171,67,9,2
+P078,[8.5] Tergrid - Turbo Discard & Stax | 2-3P,"Tergrid, God of Fright // Tergrid's Lantern",100,draft_strategy_pending_scenario_validation,1000,2026121377,31,64,217,310,262,111,30,6,0
+P079,[9.0] Winota - Human Stax & Combat Cheating | 3-4P,"Winota, Joiner of Forces",100,draft_strategy_pending_scenario_validation,1000,2026121378,29,74,265,337,216,90,16,2,0
+P080,[9.0] Zurgo Bellstriker - Red Prison Combo | 2P,Zurgo Bellstriker,100,draft_strategy_pending_scenario_validation,1000,2026121379,31,64,247,328,223,102,33,3,0
+P081,[6.0] Q - Exile Casting & Repeatable Spells | 2-4P,"Q, Stacking the Deck",100,draft_strategy_pending_scenario_validation,1000,2026121380,44,8,91,220,289,270,98,23,1
+P082,[7.0] Aragorn - Multicolor Cast Triggers | 2-4P,"Aragorn, the Uniter",100,draft_strategy_pending_scenario_validation,1000,2026121381,37,36,149,292,267,197,50,9,0
+P083,[7.5] Yidris - Cascade & Spell Storm | 2-3P,"Yidris, Maelstrom Wielder",100,draft_strategy_pending_scenario_validation,1000,2026121382,36,41,173,300,271,150,52,13,0
+P084,[8.0] Will - Lifegain & Spell Discounts | 3-4P,"Will, Scion of Peace",100,draft_strategy_pending_scenario_validation,1000,2026121383,33,65,208,311,233,141,39,3,0
+P085,[8.5] Krark & Sakashima - Coin Flip Storm | 2-4P,"Krark, the Thumbless & Sakashima of a Thousand Faces",100,draft_strategy_pending_scenario_validation,1000,2026121384,34,55,183,291,258,154,52,6,1
+P086,[8.5] Narset - Free Spells & Extra Turns | 2-4P,"Narset, Enlightened Master",100,draft_strategy_pending_scenario_validation,1000,2026121385,40,18,121,248,303,207,81,21,1
+P087,[8.5] Vivi - Spell Storm & Mana Generation | 2-4P,Vivi Ornitier,100,draft_strategy_pending_scenario_validation,1000,2026121386,33,45,195,322,274,123,38,3,0
+P088,[6.0] Arahbo - Cat Tribal & Eminence Aggro | 2P,"Arahbo, Roar of the World",100,draft_strategy_pending_scenario_validation,1000,2026121387,33,44,205,312,280,125,28,6,0
+P089,[6.0] Kira Nerys - Flash & Combat Ambush | 2-3P,"Kira Nerys, Firebrand",100,draft_strategy_pending_scenario_validation,1000,2026121388,36,46,167,281,276,178,45,7,0
+P090,[7.5] Alexios - Forced Combat & Voltron | 2-4P,"Alexios, Deimos of Kosmos",100,draft_strategy_pending_scenario_validation,1000,2026121389,34,42,182,313,267,142,44,9,1
+P091,[7.5] Skullbriar - Persistent Counters & Voltron | 2P,"Skullbriar, the Walking Grave",100,draft_strategy_pending_scenario_validation,1000,2026121390,36,32,183,288,265,174,44,13,1
+P092,[7.5] Tifa - Landfall & Explosive Voltron | 2P,Tifa Lockhart,100,draft_strategy_pending_scenario_validation,1000,2026121391,39,27,136,291,302,167,61,15,1
+P093,[8.0] Isshin - Double Attack Triggers | 3-4P,"Isshin, Two Heavens as One",100,draft_strategy_pending_scenario_validation,1000,2026121392,37,34,147,294,300,167,51,7,0
+P094,[8.0] Wolverine - Fight & Double Damage | 2-3P,"Wolverine, Best There Is",100,draft_strategy_pending_scenario_validation,1000,2026121393,34,55,196,291,266,151,35,5,1
+P095,[8.5] Ardenn & Rograkh - Free Equipment Voltron | 2P,"Rograkh, Son of Rohgahh & Ardenn, Intrepid Archaeologist",100,draft_strategy_pending_scenario_validation,1000,2026121394,31,51,212,321,266,116,31,3,0
+P096,[8.5] Cloud - Equipment Aggro & Voltron | 2P,"Cloud, Midgar Mercenary",100,draft_strategy_pending_scenario_validation,1000,2026121395,35,41,175,307,270,141,58,7,1
+P097,[8.5] Geist - Hexproof Voltron & Tempo | 2P,Geist of Saint Traft,100,draft_strategy_pending_scenario_validation,1000,2026121396,29,82,262,329,228,80,19,0,0
+P098,[8.5] Light-Paws - Turbo Auras & Protected Voltron | 2P,"Light-Paws, Emperor's Voice",100,draft_strategy_pending_scenario_validation,1000,2026121397,34,44,199,304,263,157,27,6,0

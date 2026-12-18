@@ -1,0 +1,135 @@
+{
+  "N_per_version_scenario": 12000,
+  "seed_start": 708000,
+  "metrics": {
+    "v19": {
+      "unopposed": {
+        "cast_by_2": 13.03,
+        "cast_by_3": 88.53,
+        "attack_by_2": 1.12,
+        "attack_by_3": 18.43,
+        "attack_by_4": 89.58,
+        "attack_by_5": 95.88,
+        "attack_with_fuel_by_4": 89.58,
+        "mean_hand_at_attack": 5.57,
+        "reunion_haste": 0.0,
+        "big_creature_in_grave": 5.83,
+        "reanimation_setup": 1.2,
+        "reunion_cast": 0.0,
+        "anger_haste": 0.0
+      },
+      "forced removal": {
+        "cast_by_2": 13.03,
+        "cast_by_3": 88.53,
+        "attack_by_2": 1.12,
+        "attack_by_3": 6.52,
+        "attack_by_4": 12.97,
+        "attack_by_5": 38.13,
+        "attack_with_fuel_by_4": 12.97,
+        "mean_hand_at_attack": 5.0,
+        "reunion_haste": 0.0,
+        "big_creature_in_grave": 6.32,
+        "reanimation_setup": 1.43,
+        "reunion_cast": 0.0,
+        "anger_haste": 0.0
+      }
+    },
+    "Reunion for Whisper": {
+      "unopposed": {
+        "cast_by_2": 13.03,
+        "cast_by_3": 88.46,
+        "attack_by_2": 1.12,
+        "attack_by_3": 18.49,
+        "attack_by_4": 89.68,
+        "attack_by_5": 95.78,
+        "attack_with_fuel_by_4": 89.67,
+        "mean_hand_at_attack": 5.47,
+        "reunion_haste": 0.24,
+        "big_creature_in_grave": 10.77,
+        "reanimation_setup": 2.26,
+        "reunion_cast": 9.32,
+        "anger_haste": 0.0
+      },
+      "forced removal": {
+        "cast_by_2": 13.03,
+        "cast_by_3": 88.46,
+        "attack_by_2": 1.12,
+        "attack_by_3": 6.62,
+        "attack_by_4": 13.36,
+        "attack_by_5": 39.17,
+        "attack_with_fuel_by_4": 13.36,
+        "mean_hand_at_attack": 4.91,
+        "reunion_haste": 1.26,
+        "big_creature_in_grave": 11.6,
+        "reanimation_setup": 2.67,
+        "reunion_cast": 9.8,
+        "anger_haste": 0.0
+      }
+    },
+    "Reunion for Saw": {
+      "unopposed": {
+        "cast_by_2": 13.03,
+        "cast_by_3": 88.91,
+        "attack_by_2": 1.12,
+        "attack_by_3": 18.49,
+        "attack_by_4": 90.16,
+        "attack_by_5": 96.12,
+        "attack_with_fuel_by_4": 90.15,
+        "mean_hand_at_attack": 5.55,
+        "reunion_haste": 0.28,
+        "big_creature_in_grave": 10.97,
+        "reanimation_setup": 2.31,
+        "reunion_cast": 9.76,
+        "anger_haste": 0.0
+      },
+      "forced removal": {
+        "cast_by_2": 13.03,
+        "cast_by_3": 88.91,
+        "attack_by_2": 1.12,
+        "attack_by_3": 6.61,
+        "attack_by_4": 13.46,
+        "attack_by_5": 39.73,
+        "attack_with_fuel_by_4": 13.46,
+        "mean_hand_at_attack": 4.99,
+        "reunion_haste": 1.46,
+        "big_creature_in_grave": 11.89,
+        "reanimation_setup": 2.76,
+        "reunion_cast": 10.38,
+        "anger_haste": 0.0
+      }
+    },
+    "Reunion for Whisper + Anger for Saw": {
+      "unopposed": {
+        "cast_by_2": 13.03,
+        "cast_by_3": 88.46,
+        "attack_by_2": 1.16,
+        "attack_by_3": 19.12,
+        "attack_by_4": 89.77,
+        "attack_by_5": 95.78,
+        "attack_with_fuel_by_4": 89.75,
+        "mean_hand_at_attack": 5.47,
+        "reunion_haste": 0.23,
+        "big_creature_in_grave": 10.44,
+        "reanimation_setup": 2.16,
+        "reunion_cast": 9.28,
+        "anger_haste": 0.81
+      },
+      "forced removal": {
+        "cast_by_2": 13.03,
+        "cast_by_3": 88.46,
+        "attack_by_2": 1.16,
+        "attack_by_3": 7.28,
+        "attack_by_4": 14.11,
+        "attack_by_5": 39.88,
+        "attack_with_fuel_by_4": 14.11,
+        "mean_hand_at_attack": 4.93,
+        "reunion_haste": 1.18,
+        "big_creature_in_grave": 11.23,
+        "reanimation_setup": 2.57,
+        "reunion_cast": 9.77,
+        "anger_haste": 1.04
+      }
+    }
+  },
+  "limitations": "Greedy partial opening goldfish; no blockers, opponent spells except stylized sorcery-speed first commander removal after non-haste cast, no trigger resolution, no life payments tracked, no other card effects, Arena haste omitted, draw after land drop cannot replay a missed land until next turn; fixed simplified mulligans and land choice. Not win rates."
+}

@@ -1,0 +1,9 @@
+﻿date,participants,reported_result,reported_log,status
+2026-12-13T08:26:43Z,"Jodah, the Unifier; Slimefoot, the Stowaway",Jodah turn-six win; five life remaining,no surviving log located,Manual exhibition; not official.
+2026-12-13T08:46:14Z,"Yidris, Maelstrom Wielder; Kadena, Slinking Sorcerer",Yidris turn-six win; seed 3843961983,battle_random_state.json,Indexed only; later excluded from official standings; exact Kadena variant unconfirmed.
+2026-12-13T08:56:58Z,"Kira Nerys, Firebrand; Morophon, the Boundless",Kira reported turn-eleven win; seed 578206639,battle002_state.json,Indexed only; earlier exhibitions quarantined after rules audit; not validated.
+2026-12-13T09:11:19Z,"Kira Nerys, Firebrand; Morophon, the Boundless",Kira reported turn-eight win; seed 531592365,battle003_log.json,Indexed only; later flagged rules-invalid because blinking Kira does not return her attacking.
+2026-12-13T09:18:51Z,"The Master, Multiplied; Kira Nerys, Firebrand",Kira reported turn-ten win; seed 81198629,battle004_log.json,Indexed only; quarantined exhibitions; exact Master variant unverified.
+2026-12-13T09:24:20Z,"The Great Goblin; Kira Nerys, Firebrand",Great Goblin reported turn-eight win; seed 2831365780,battle005_state.json,Indexed only; quarantined exhibitions; not validated.
+2026-12-15T14:59:06Z,"Georgiou, Terran Emperor; Arcades, the Strategist; Kresh the Bloodbraided",Georgiou reported turn-six win,no surviving log located,Manual exhibition; one favorable sample; not official.
+2026-12-14T19:53:39Z,"Georgiou, Terran Emperor; Light-Paws, Emperor's Voice; Narset, Enlightened Master; Tergrid, God of Fright // Tergrid's Lantern",Three separate Georgiou opponent trials: reported win vs Light-Paws T6; loss vs Narset T9; unfinished vs Tergrid T7.,no surviving log located,Indexed manual trials only. Do not treat as league or win-rate evidence.

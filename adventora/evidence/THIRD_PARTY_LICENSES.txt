@@ -1,0 +1,59 @@
+Adventora - third-party data and licences
+
+Adventora's program code is original and licensed under the GNU GPL v3 (see LICENSE).
+No other addon's code is included. Optional integrations with other addons read their
+public APIs at runtime only. The files below contain adapted data from the listed sources.
+
+CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) - these adapted files stay under CC BY-SA 4.0:
+  Data/DropObservations.lua, Data/DeferredDropObservations.lua, Data/ConfirmedSources.lua,
+  Data/CommunityLoot.lua, Data/MaterialSources.lua, Data/EverlootRates.lua,
+  Data/EverlootSources.lua, Data/EverlootObservedNames.lua
+  - Forever Drop Tables contributors, https://github.com/valcheffnet/DropTables
+  - Data from Everloot (https://everloot.app), CC BY-SA 4.0
+  Licence text: Data/LICENSE-DATA.txt
+
+CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/):
+  Data/CreatureObservations.lua, Data/VendorObservations.lua, Data/BossObservations.lua,
+  Data/PolestarLoot.lua, parts of Data/WorldExpansion.lua
+  - Data from Efficient Games (https://efficient.games), licensed under CC BY 4.0
+  - Polestar contributors, https://github.com/Polestar-Guides/polestar
+  Licence text: Data/LICENSE-EGLINK.txt
+
+GNU GPL v3 (or later where stated):
+  Data/WhatItDrops/*, Data/LootPoolIndex.lua - WhatItDrops by Sokratis (CMaNGOS classic-db)
+  Data/OneForAll/* - OneForAll Forever by Smoergi; GearWeights.lua from Geared Forever by
+    fistedwaffles05; quest/NPC facts from QuestieDB (see Data/OneForAll/QUESTIEDB-UPSTREAM-LICENSE.md)
+  Data/ForeverWorldCatalog.lua, Data/ForeverGatherCatalog.lua, Data/ReviewedRareHunts.lua - QuestieDB
+  Data/Community/* - ForeverDB (sources listed in Data/Community/LICENSE-DATA.txt)
+  Data/WorldExpansion.lua, Data/RecorderQuestRewards.lua - ForeverDB recorder, WorldCodex
+  Data/SkillUp/TrainerSets.lua - SkillUp Forever by cjber (CMaNGOS classic-db)
+  Data/QuestGivers.lua - quest givers, turn-ins, rewards and NPC positions from ForeverDB,
+    https://github.com/foreverfraddons/forever-db (GPL-3.0), built from the WoW Forever client tables,
+    AllTheThings (MIT), QuestieDB (GPL-3.0) and in-game recordings. Reputation tables are not used.
+    Licence text: Data/Community/LICENSE-GPL.txt; see Data/PROVENANCE-QUESTGIVERS.md
+  Data/DungeonBossDrops.lua - dungeon boss drops from ForeverDB, https://github.com/foreverfraddons/forever-db (GPL-3.0; same credit and licence text as above). 0.10.48 adds ForeverDB's boss-to-item links for the nine Forever-added dungeons, including items with no recorded drop chance; see Data/PROVENANCE-DUNGEON-BOSSES.md
+  Data/DungeonRosters.lua - dungeon boss names per instance, from the cMaNGOS instance boss lists and ForeverDB creature names (facts only; same credits as above). 0.10.48 adds 16 Forever dungeon bosses from ForeverDB.
+
+Independently checked game facts (item, boss, entrance and material leads; no copied tables):
+  Data/ReviewedBossSources.lua, Data/ReviewedMaterialLeads.lua - see Data/PROVENANCE-REVIEWED-BOSSES.md and Data/PROVENANCE-MATERIALS.md
+
+MIT:
+  Data/ItemDB/*, Data/CommunityVendorPrices.lua - LibItemDB by Pimptasty (includes AllTheThings and WoWSims facts)
+  Data/ProfessionRecipes.lua, Data/RecipeTeachingItems.lua, Data/CraftedItems.lua - LibProfessionDB by Pimptasty
+  Upstream MIT notices kept: WoWSims (Data/ItemDB/LICENSE-WoWSims.txt), AllTheThings, Blackthornes Farmer, pfQuest, InFlight (Data/Community/, Data/WhatItDrops/)
+
+Each Data/PROVENANCE-*.md file records the exact source file, its hash and what was changed.
+
+FishMate (MIT licence, copyright 2026 AndreiBerkut): per-zone base fishing skill numbers
+in FishingSpots.lua. Facts only; licence text in Data/LICENSE-FISHMATE.txt.
+
+World of Warcraft and related names are trademarks of Blizzard Entertainment. Game data
+remains the property of Blizzard Entertainment. Adventora is not affiliated with Blizzard
+Entertainment or any project above.
+
+Fishing pool points (Data/ForeverFishWaters.lua): eight spawn coordinates, four for "Shipwreck Debris" (Dustwallow Marsh)
+and four for "Patch of Elemental Water" (Azshara), taken from the Forever QuestieDB catalog (QuestieDB, GPL-3.0). Coordinates are
+facts about the game world, copied without any code. Licence caveat, stated plainly: QuestieDB's own licence file says some historic
+contributions "never had a proper license", so the data's licensing is not fully settled. The pins ship at the release owner's
+decision and risk. The file is self-contained: removing Data/ForeverFishWaters.lua and its line in each .toc file removes the pins
+and nothing else changes.

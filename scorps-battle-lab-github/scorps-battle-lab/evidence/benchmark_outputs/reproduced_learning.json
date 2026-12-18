@@ -1,0 +1,11 @@
+{
+  "tests_run": 20,
+  "failures": 0,
+  "errors": 0,
+  "passed": 20,
+  "archive_checkpoint": 141,
+  "hope_branch": "Recorded turn-five Galvanic Blast finish prohibited after resolved Hope activation at end of combat on turn four. Alternative outcome not simulated.",
+  "official_games_added": 0,
+  "complete_games_added": 0,
+  "scope": "Standalone guard subset and diagnostic; not wired into original manual harness. Ninjutsu tests cover eligibility only, not object movement or combat. Hope sacrifice/target legality and phase expiration are simplified in guard; actual physical-card cost must be handled by full state engine."
+}

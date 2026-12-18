@@ -1,0 +1,32 @@
+﻿period,experiment,evidence_level,quantity,unit,finding,primary_historical_source,qualification
+2026-05,Cornbread reusable prompt workflow,Indexed prompt,,,Verify suspicious text and external recommendation data,Indexed May 12 and May 15 conversations,No numerical performance result claimed
+2026-07,Cornbread Source of Truth,Inspected,10000,maximum games per individual run,Approx 5000 screening; paired seeds where practical; patch-forward workflow and execution-before-claims requirements,Cornbread/README_SOURCE_OF_TRUTH.md,Workflow document; not proof all runs complied
+2026-07,Cruelclaw phase 1,Inspected; raw count recalculated,20000,individual opening-model records,35.135% commander cast by turn 4; 68.23% first attack by turn 6,cruelclaw_phase1_20000_results.csv,Earlier simplified model; not comparable directly to December or full wins
+2026-07,Norin finalists,Inspected,10000,model runs per configuration,24.12% baseline to 28.44% Witty Roastmaster,norin_finalists_10000_each.csv,Archived same recorded seed; +4.32 percentage points; engine not rerun
+2026-07,Alexios V10.2,Inspected,10000,modeled games,5126 modeled wins by round 8; 3447/4874 losses or unfinished attributed to commander removal/tax,cornbread_v10_2_current_deck_summary_10000.csv; cornbread_v10_2_current_deck_loss_reasons_10000.csv,Simplified strategic model; not independently adjudicated
+2026-07,Forge V12 reliability,Inspected,10,attempted runs,"9 completed, 1 timeout, 9 invalid-attack warnings, 76 zone corrections",Cornbread/V12/reports/alexios_candidate_A_reliability_10_summary.json,Nine candidate wins among completed runs; not competitive win-rate proof
+2026-12,Collection history,Reproduced comparison,98,final deck records,"66 changed existing, 9 unchanged existing, 23 newly observed; 1343 added and 1340 removed copies",Four collection exports; deck_change_history.csv,Not a performance test; most changes predate formal Battle Lab
+2026-12,Recommendation dataset,Inspected,15858,recommendation records,75 deck records in external-data recommendation export,Scorp_EDH_Recommendations.json,"Candidate suggestions, not adopted swaps or simulations"
+2026-12,Pilot handbook,Reproduced,96000,raw sampled opening hands,All 96 histograms and first three recorded hands per deck match; 98 profiles including 2 incomplete,Scorp_Battle_Lab_Pilot_Handbook.json; handbook_reproduction.json,"Front-face lands only, no mulligan, colors, ramp, opponents, or win conditions modeled"
+2026-12,Pilot handbook manual work,Plan / manual scenario,12,manual rules drills,4 reviewed opening hands also documented,Scorp_Battle_Lab_Pilot_Handbook.json,Not executed matches
+2026-12,Advanced drills,Reproduced membership checks; manual scenario,33,constructed drills,22 decks; 93/93 cited card references verified against collection,Scorp_Battle_Lab_Advanced_Pilot_Drills.json; handbook_reproduction.json,"Membership confirmed, not automatic proof of legal or optimal tactical line"
+2026-12,League schedule,Plan,3306,planned games,58 candidate decks; zero official results,Scorp_Grand_League_S1_v2.json,Never count as completed games
+2026-12,Battle Lab tracker,Reproduced,13,tests,13/13 passed,Scorp_Battle_Lab_v2.zip,Targeted checks; scope not full rules engine
+2026-12,Battle Lab certification,Reproduced,39,checks,39/39 passed; exact report,Scorp_Battle_Lab_v2_1.zip,Includes scheduled opening structural checks; launch remained blocked
+2026-12,Learning guard,Reproduced,20,checks,20/20 passed; prior finishing line blocked in test,Scorp_Battle_Lab_Learning_003.zip,Standalone guard; no alternate winner proven
+2026-12,Cruelclaw incremental,Reproduced,60000,partial runs,6.12%→12.03% early deployment; 60.95%→67.00% recast by turn 6 under modeled disruption,Scorp_Cruelclaw_Incremental.zip; reproduced_incremental.json,5 configurations × 3 conditions × 4000 seeds; not win rates
+2026-12,Cruelclaw Round 6,Reproduced,96000,partial runs,Forced-removal attack by turn 5: 38.13%→39.17%,Scorp_Cruelclaw_Round6.zip; reproduced_round6.json,4 configurations × 2 conditions × 12000; attack readiness only
+2026-12,Cruelclaw mirror,Inspected; six latest replays reproduced,10,manual practice games,5–5; starting player wins 8/10,Scorp_Cruelclaw_Mirror_Series.zip; Scorp_Cruelclaw_Mirror_Extended.zip,"Small, non-blind sample, two extra-series concessions"
+2026-12,Alexios practice,Inspected,4,unranked games,Manually selected tactical sequences,Scorp_Alexios_1v1_Trials.zip,No competitive win rate
+2026-12,Child V8/V9,Inspected,6000,aggregate partial/model runs,12 aggregate rows × 500,child_of_alara_v8_v9_results.jsonl,"Historical model output, not rerun"
+2026-12,Child V11,Inspected,2700,individual model rows,"Goldfish, blockers, removal",child_v11_results.jsonl,Possible overlaps with later tests; not rerun
+2026-12,Child V11/V12,Inspected; result recalculated,2160,individual model rows,Three-player forced-removal completion by T10: 46/120 → 58/120,child_v11_v12_results.jsonl,"Historical model output, not rerun"
+2026-12,Jodah V2,Inspected,3000,model rows,Multiple modeled opponent counts and disruption conditions,jodah_v2_results.jsonl,May overlap with subsequent variants
+2026-12,Jodah V2/V3,Inspected; result recalculated,6000,model rows,"Three-player removal mean completion turn 8.39→7.72, 300/variant",jodah_v2_v3_results.jsonl,"Historical model output, not rerun"
+2026-12,Jodah V4,Inspected,6623,valid JSONL rows,"4 configs with 1400 each, final 1023",jodah_v4_validation.jsonl,Incomplete/unequal batch; do not treat as balanced
+2026-12,Tidus payoff evaluation,Indexed report,140000,reported partial scenarios,Seven starting conditions,December 14 conversation,Matching original code/output not recovered
+2026-12,Tidus mana-base evaluation,Indexed report,216000,reported sequences,18 configurations × 12000,December 14 conversation,Matching original code/output not recovered
+2026-12,The Master,Indexed report,50000,reported paired hands,Six-mana timing estimate,December 9 conversation,Matching original code/output not recovered
+2026-12,Final Invasion,Indexed report,50000,reported paired trials,Opening availability/protection tradeoff,December 9 conversation,Matching original code/output not recovered
+2026-12,Conquest V4,Indexed report,80000,reported model runs,Random deck-order comparisons by pod size,December 10 conversation,Matching original code/output not recovered
+2026-12,Ninth Doctor and Clara,Indexed report,12000,reported partial runs,3000 simplified goldfish plus 9000 randomized trials,December 9 conversation,Matching original code/output not recovered

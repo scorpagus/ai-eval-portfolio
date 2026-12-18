@@ -1,0 +1,22 @@
+{
+  "profiles": 98,
+  "sampled_decks": 96,
+  "opening_hands": 96000,
+  "matching_histograms": 96,
+  "matching_first_three_hand_sequences": 96,
+  "drills": 33,
+  "drill_decks": 22,
+  "matching_card_references": 93,
+  "collection_sha256": "b065672cd77e9a3730e42f5d09ad7f7b1b6aa062940ccf8cc19375cb898adf27",
+  "land_histogram": {
+    "0": 4407,
+    "1": 17357,
+    "2": 28546,
+    "3": 26330,
+    "4": 14159,
+    "5": 4384,
+    "6": 766,
+    "7": 51
+  },
+  "scope": "Raw random draws and card inventory references only; no rules outcomes or full-game validation"
+}

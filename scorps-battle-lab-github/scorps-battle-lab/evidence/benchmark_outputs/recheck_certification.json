@@ -1,0 +1,177 @@
+{
+  "source_sha256": "b065672cd77e9a3730e42f5d09ad7f7b1b6aa062940ccf8cc19375cb898adf27",
+  "rules_version": "2.1-preseason",
+  "prior_structural_tests": {
+    "round_robin_balance": "pass",
+    "unique_ids_and_seeds": "pass",
+    "reproducible_setup": "pass",
+    "duplicate_missing_retyped_card_detection": "pass",
+    "all_candidate_opening_states": "pass",
+    "official_games_played": 0,
+    "full_mtg_rules_engine": false
+  },
+  "tests": [
+    {
+      "test": "baseline inventory",
+      "status": "pass"
+    },
+    {
+      "test": "duplicate physical card",
+      "status": "pass"
+    },
+    {
+      "test": "missing physical card",
+      "status": "pass"
+    },
+    {
+      "test": "altered physical identity",
+      "status": "pass"
+    },
+    {
+      "test": "negative mana",
+      "status": "pass"
+    },
+    {
+      "test": "unknown mana color",
+      "status": "pass"
+    },
+    {
+      "test": "unknown active player",
+      "status": "pass"
+    },
+    {
+      "test": "invalid commander damage source",
+      "status": "pass"
+    },
+    {
+      "test": "missing tax ledger key",
+      "status": "pass"
+    },
+    {
+      "test": "dangling stack reference",
+      "status": "pass"
+    },
+    {
+      "test": "dangling attachment",
+      "status": "pass"
+    },
+    {
+      "test": "negative object counter",
+      "status": "pass"
+    },
+    {
+      "test": "all 3306 scheduled opening states",
+      "status": "pass"
+    },
+    {
+      "test": "deterministic seed replay",
+      "status": "pass"
+    },
+    {
+      "test": "pilot view excludes opponent hand and both library orders",
+      "status": "pass"
+    },
+    {
+      "test": "complex face-down view fails closed",
+      "status": "pass"
+    },
+    {
+      "test": "1v1 London mulligan replay and six-card keep",
+      "status": "pass"
+    },
+    {
+      "test": "free-mulligan parameter (multiplayer rule fixture)",
+      "status": "pass"
+    },
+    {
+      "test": "illegal bottom choice rejected",
+      "status": "pass"
+    },
+    {
+      "test": "colored payment",
+      "status": "pass"
+    },
+    {
+      "test": "colorless cannot pay colored costs",
+      "status": "pass"
+    },
+    {
+      "test": "insufficient total mana",
+      "status": "pass"
+    },
+    {
+      "test": "stolen permanent returns to owner graveyard",
+      "status": "pass"
+    },
+    {
+      "test": "zone changes reset object state and increment incarnation",
+      "status": "pass"
+    },
+    {
+      "test": "spell copy is virtual, original counted once",
+      "status": "pass"
+    },
+    {
+      "test": "draw consumes actual top card",
+      "status": "pass"
+    },
+    {
+      "test": "zero life loss",
+      "status": "pass"
+    },
+    {
+      "test": "ten poison loss",
+      "status": "pass"
+    },
+    {
+      "test": "commander damage not aggregated across commanders",
+      "status": "pass"
+    },
+    {
+      "test": "empty library loses only after attempted draw",
+      "status": "pass"
+    },
+    {
+      "test": "loss override fails closed",
+      "status": "pass"
+    },
+    {
+      "test": "opposite counters cancel pairwise",
+      "status": "pass"
+    },
+    {
+      "test": "Mikaeus persist/undying eligibility alternates",
+      "status": "pass"
+    },
+    {
+      "test": "consecutive passes on empty stack advance step",
+      "status": "pass"
+    },
+    {
+      "test": "consecutive passes with stack resolve top only",
+      "status": "pass"
+    },
+    {
+      "test": "out-of-priority action rejected",
+      "status": "pass"
+    },
+    {
+      "test": "duplicate result rejected in fixture",
+      "status": "pass"
+    },
+    {
+      "test": "unfinished result rejected",
+      "status": "pass"
+    },
+    {
+      "test": "practice result cannot enter official ledger",
+      "status": "pass"
+    }
+  ],
+  "passed": 39,
+  "failed": 0,
+  "official_games_played": 0,
+  "complete_practice_games": 0,
+  "full_rules_engine": false,
+  "launch_gate": "blocked"
+}
